@@ -1,0 +1,20 @@
+[workspace]
+
+[package]
+name = "team_avg_roster"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+publish = false
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+ore-plugin-abi = { path = "../../crates/ore-plugin-abi" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "unwind"
