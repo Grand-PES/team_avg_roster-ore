@@ -11,7 +11,7 @@ publish = false
 crate-type = ["rlib", "cdylib"]
 
 [dependencies]
-ore-plugin-abi = { path = "../../crates/ore-plugin-abi" }
+ore-plugin-abi = { git = "https://github.com/Grand-PES/ore-plugin-abi.git", branch = "main" }
 
 [profile.release]
 opt-level = 3

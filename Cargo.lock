@@ -4,7 +4,8 @@ version = 4
 
 [[package]]
 name = "ore-plugin-abi"
-version = "0.1.0"
+version = "0.2.0"
+source = "git+https://github.com/Grand-PES/ore-plugin-abi.git?branch=main#b50012c7da2f01deb507100f7a491323b086289f"
 
 [[package]]
 name = "team_avg_roster"
